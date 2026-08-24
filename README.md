@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Aarush 👋
 
-<!--
-**ggnik4/ggnik4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate at IIT Guwahati interested in software engineering, machine learning, and building systems from the ground up.
 
-Here are some ideas to get you started:
+Currently exploring:
+- Software engineering and backend systems
+- Machine learning and applied AI
+- Distributed and decentralized systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Work
+
+### Secretly — Decentralized Messaging System
+Contributed to a decentralized messaging system with a focus on relayer infrastructure, transaction batching, multi-chain deployment, and gas optimization.
+
+Worked with Ethereum Sepolia, Arbitrum Sepolia, B3, Solidity, Hardhat, React, Express, and ethers.js.
+
+[View Project](https://github.com/ggnik4/decentralized-messaging-system)
+
+## Tech
+
+C++ • Python • JavaScript • React • Solidity • Git
